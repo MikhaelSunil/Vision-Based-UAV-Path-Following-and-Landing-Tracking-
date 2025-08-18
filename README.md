@@ -1,33 +1,32 @@
-# Vision-Based-UAV-Path-Following-and-Landing-Tracking-
+# Vision-Based UAV Path Following and Landing Tracking
 
 This project implements an **autonomous flight control system** for the **Parrot Mambo drone** using **MATLAB and Simulink**.  
 The drone is capable of **tracking a line, predicting turns, correcting yaw, and performing autonomous landing** based on visual markers.
 
----
 
 ##  Features
 
--  **Line Tracking**  
+- **Line Tracking**  
   The drone follows a predefined line on the ground using real-time image processing.
 
--  **Turn Prediction & Yaw Correction**  
+- **Turn Prediction & Yaw Correction**  
   Predicts upcoming turns from the line trajectory and adjusts yaw to maintain smooth navigation.
 
--  **Dynamic Adaptation**  
+- **Dynamic Adaptation**  
   Responds to sudden changes in direction such as sharp turns or intersections.
 
--  **Autonomous Landing**  
+- **Autonomous Landing**  
   Detects a special landing marker on the ground and executes an automated descent and safe landing sequence.
 
--  **MATLAB + Simulink Integration**  
+- **MATLAB + Simulink Integration**  
   MATLAB handles image processing and decision-making, while Simulink manages control, simulation, and deployment.
 
--  **Deployable on Parrot Mambo Drone**  
+- **Deployable on Parrot Mambo Drone**  
   Compatible with the Parrot Mambo using MATLAB’s official support package.
 
 ---
 
-## 🛠 Technology Stack
+##  Technology Stack
 
 - **MATLAB** – Image processing & flight control logic  
 - **Simulink** – Model-based control design & simulation  
@@ -35,22 +34,28 @@ The drone is capable of **tracking a line, predicting turns, correcting yaw, and
 
 ---
 
-##  Project Structure
-│
+## 📂 Project Structure
+│  
 ├── controller/           
 ├── libraries/           
 ├── linearAirframe/       
 ├── mainModels/         
 ├── nonlinearAirframe/    
-├── resources/             
+├── resources/   ← *(Add screenshots, demo images, or GIFs here)*            
 ├── support/           
 ├── tasks/                
 ├── tests/                
-├── utilities/
+├── utilities/  
 ├── work/                 
-│
+│  
 ├── MinidroneCompetition.prj    
 ├── waypoints2.csv            
-└── README.md                
+└── README.md              
 
+## ✨ Demo
+
+
+![Drone Simulation](resources/simulation_screenshot.png)
+
+![Path Tracking](resources/path_tracking.png)
 
