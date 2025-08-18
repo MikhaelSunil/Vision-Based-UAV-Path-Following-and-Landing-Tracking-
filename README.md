@@ -56,5 +56,6 @@ The drone is capable of **tracking a line, predicting turns, correcting yaw, and
 
 ![Drone Simulation](assets/sim_img.png)
 
-![Path Tracking](assets/sim_vid.mp4)
+📹 [Watch Simulation Video](https://youtu.be/eX6ALJ665qU)
+
 
