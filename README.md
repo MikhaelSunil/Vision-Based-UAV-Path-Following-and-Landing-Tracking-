@@ -52,7 +52,6 @@ The drone is capable of **tracking a line, predicting turns, correcting yaw, and
 ├── waypoints2.csv            
 └── README.md              
 
-## ✨ Demo
 
 
 ![Drone Simulation](assets/sim_img.png)
